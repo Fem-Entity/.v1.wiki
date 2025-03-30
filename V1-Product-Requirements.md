@@ -12,7 +12,7 @@
 
 ---
 
-## 🔥 1. Goal
+## 1. Goal
 
 Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enables:
 
@@ -22,7 +22,7 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 
 ---
 
-## 👥 2. User Types
+## 2. User Types
 
 | User Type     | Capabilities |
 |---------------|-------------|
@@ -31,7 +31,7 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 
 ---
 
-## 🧭 3. Core User Flows
+## 3. Core User Flows
 
 1. **Client Onboarding**: Sign up → Select wellness focus → Skip/complete profile  
 2. **Practitioner Registration**: Sign up → Upload certifications → Wait for approval  
@@ -40,9 +40,9 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 
 ---
 
-## 🧱 4. MVP Feature Scope
+## 4. MVP Feature Scope
 
-### ✅ App Functionality
+### App Functionality
 
 | Module        | Requirement |
 |---------------|-------------|
@@ -54,7 +54,7 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 | **Payments** | Stripe or PayPal; basic transaction view |
 | **Admin Panel** | View all profiles and acivities |
 
-### 🧠 AI (Developed in Parallel)
+### AI (Developed in Parallel)
 
 | Feature              | Description |
 |----------------------|-------------|
@@ -64,7 +64,7 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 
 ---
 
-## 📅 5. Timeline & Milestones
+## 5. Timeline & Milestones
 
 | Milestone | Dates | Description |
 |----------|--------|-------------|
@@ -77,7 +77,7 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 
 ---
 
-## 🧑‍💻 6. Team Responsibilities
+## 6. Team Responsibilities
 
 | Name         | Role                     | Focus |
 |--------------|--------------------------|-------|
@@ -90,7 +90,7 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 
 ---
 
-## ✅ 7. Acceptance Criteria Example
+## 7. Acceptance Criteria Example
 
 **Booking Flow**
 - [ ] Clients can search practitioners by specialty
@@ -101,7 +101,7 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 
 ---
 
-## ⛔ 8. Out of Scope (for MVP)
+## 8. Out of Scope (for MVP)
 
 - Reviews & testimonials
 - Recurring session support
@@ -109,11 +109,11 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 
 ---
 
-## 📎 9. Resources
+## 9. Resources
 
-- 🔗 [Figma Prototype](https://www.figma.com/design/xEJ1Lm3HjWU0TzH88d3EQN/MVP-Design?node-id=1-2&t=7jjDxC9aup6JvKYr-1)  
-- 🗂️ [Timeline Gantt (Google Sheets)]()  
-- ✅ [Weekly Task Tracker (Trello/JIRA)]()
+- [Figma Prototype](https://www.figma.com/design/xEJ1Lm3HjWU0TzH88d3EQN/MVP-Design?node-id=1-2&t=7jjDxC9aup6JvKYr-1)  
+- [Timeline Gantt (Google Sheets)]()  
+- [Weekly Task Tracker (Trello/JIRA)]()
 
 ---
 
