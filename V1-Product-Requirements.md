@@ -47,13 +47,13 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 
 | Module        | Requirement |
 |---------------|-------------|
-| **Auth** | Sign up via email/phone; separate flows for clients & practitioners |
+| **Auth** | Sign up via email; separate flows for clients & practitioners |
 | **Profile Setup** | Clients: Wellness goals; Practitioners: Bio, specialties |
 | **Verification** | Certification upload + manual approval via admin panel |
 | **Booking System** | Availability setup, booking, reschedule, cancel, email confirmations |
-| **Waiting Room + Video** | Twilio/WebRTC integration, pre-session UI |
+| **Waiting Room + Video** | Waiting Room integration, pre-session UI |
 | **Payments** | Stripe or PayPal; basic transaction view |
-| **Admin Panel** | View & approve practitioner profiles, manage bookings |
+| **Admin Panel** | View all profiles and acivities |
 
 ### 🧠 AI (Developed in Parallel)
 
@@ -83,11 +83,11 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 | Name         | Role                     | Focus |
 |--------------|--------------------------|-------|
 | Michelle     | Backend & Architecture   | Auth, APIs, Admin, Booking, Payments |
-| Jocelyne     | ML & Full Stack          | AI personalization & matching |
+| Jocelyne     | ML & Full Stack          | AI personalization & matching, Full-Stack support |
 | Onyinyechi   | Frontend & Prompts       | Booking, Forms, Integration |
 | Shreya       | Frontend Intern          | UI components, support |
 | Jessica      | Frontend Intern (May)    | Booking, Waiting Room UI |
-| Samriddhi    | Design & Frontend (May)  | Figma, Handoff, Mobile responsiveness |
+| Samriddhi    | Design & Frontend (May)  | Figma, Mobile responsiveness |
 
 ---
 
