@@ -1,5 +1,4 @@
-# 🧬 Fem Entity MVP – Product Requirements Document (PRD)
-
+# 🧬 Fem Entity V1
 **Version:** v1.0  
 **Last Updated:** March 31, 2024  
 **Owner:** Ivana Wang  
