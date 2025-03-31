@@ -60,7 +60,7 @@ Build and launch a functional MVP of Fem Entity by **July 21, 2024** that enable
 |----------------------|-------------|
 | **Personalized Recommendations** | Based on user profile and wellness focus |
 | **Smart Matching** | Client–Practitioner matching engine |
-| **Onboarding Assistant** | AI-driven support during client onboarding |
+| **AI Chat/Search** | LLM Chatbot |
 
 ---
 
